@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.dicisa.net/</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://www.dicisa.net/</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
   <url><loc>https://www.dicisa.net/eficiencia-energetica-industrial/</loc><lastmod>2026-10-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.dicisa.net/automatizacion-industrial-sonora/</loc><lastmod>2026-11-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.dicisa.net/automatizacion-industrial-sonora/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.dicisa.net/refrigeracion-industrial-inteligente/</loc><lastmod>2026-10-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.dicisa.net/blog/eficiencia-proyectos-constructivos-pmi-kpis/</loc><lastmod>2026-11-21</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.dicisa.net/blog/eficiencia-proyectos-constructivos-pmi-kpis/</loc><lastmod>2026-11-25</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.dicisa.net/cotizar</loc><lastmod>2026-11-28</lastmod><changefreq>yearly</changefreq><priority>0.6</priority></url>
 </urlset>
